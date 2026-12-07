@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect - Meal Catalogue Management</title>
+    <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="../../index.html" class="logo">CareConnect</a>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="catalogue.html" class="active">Meal Catalogue</a></li>
+            <li><a href="orders.html">Manage Orders</a></li>
+            <li><a href="../profile.html">Profile</a></li>
+            <li><a href="../login.html" onclick="return confirmLogout()">Logout</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <h1>Dietary Meals & Supplies Catalogue</h1>
+        <p class="text-muted">Manage items available for elderly and differently-abled individuals with dietary requirement tags.</p>
+
+        <div id="catalogue-alert" class="alert hidden"></div>
+
+        <div class="row">
+            <div class="col card">
+                <h2>Add Item to Catalogue</h2>
+                <form id="add-item-form" method="post" onsubmit="return addCatalogueItem()">
+                    <div class="form-group">
+                        <label for="item_name">Meal or Item Name</label>
+                        <input type="text" id="item_name" name="item_name" placeholder="e.g. Steamed Chicken & Vegetable Soup" required>
+                    </div>
+
+                    <div class="row">
+                        <div class="col form-group">
+                            <label for="price">Price (BDT ৳)</label>
+                            <input type="number" id="price" name="price" placeholder="e.g. 180" required>
+                        </div>
+                        <div class="col form-group">
+                            <label for="category">Category</label>
+                            <select id="category" name="category" required>
+                                <option value="Meal Package">Meal Package</option>
+                                <option value="Soup / Broth">Soup / Broth</option>
+                                <option value="Daily Supplies">Daily Supplies</option>
+                                <option value="Hygiene Kit">Hygiene Kit</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dietary_tag">Special Dietary Tag</label>
+                        <select id="dietary_tag" name="dietary_tag" required>
+                            <option value="Diabetic-Friendly">Diabetic-Friendly (Low Sugar)</option>
+                            <option value="Low-Salt">Low-Salt (Heart Care)</option>
+                            <option value="Soft Food">Soft Food (Easy Chewing)</option>
+                            <option value="High Fiber">High Fiber</option>
+                            <option value="General Healthy">General Healthy</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" id="catalogue-submit" class="btn btn-primary btn-block">Add to Menu</button>
+                </form>
+            </div>
+
+            <div class="col card">
+                <h2>Provider Guidelines for Elder Nutrition</h2>
+                <ul class="guidelines-list">
+                    <li>Meals must strictly adhere to tagged dietary categories (e.g. no refined sugars in diabetic-friendly meals).</li>
+                    <li>Packaging must be clean, tamper-evident, and easy for elderly individuals to open.</li>
+                    <li>Delivery times should align with standard elder eating schedules (lunch: 12:30 PM - 1:30 PM, dinner: 7:30 PM - 8:30 PM).</li>
+                    <li>Cash is collected directly on delivery; provide an itemized receipt.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Current Active Menu & Supplies</h2>
+            <table class="table" id="catalogue-table">
+                <thead>
+                    <tr>
+                        <th>Item Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Dietary Tag</th>
+                        <th>Stock Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="catalogue-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 CareConnect - AIUB Web Technologies Group 5</p>
+    </footer>
+
+    <script src="../../models/store.js"></script>
+    <script src="../../models/catalogueModel.js"></script>
+    <script src="../../controllers/providerController.js"></script>
+    <script src="../../controllers/mainController.js"></script>
+</body>
+</html>
