@@ -31,6 +31,7 @@
                 <thead>
                     <tr>
                         <th>User Name</th>
+                        <th>User ID</th>
                         <th>Email</th>
                         <th>Role</th>
                         <th>Registered Area</th>
@@ -38,48 +39,7 @@
                         <th>Action</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Abdul Rahman</strong></td>
-                        <td>abdul.rahman@careconnect.local</td>
-                        <td>Care Seeker</td>
-                        <td>Dhanmondi, Dhaka</td>
-                        <td><span class="badge badge-success badge-user-status">Active</span></td>
-                        <td><button type="button" class="btn btn-danger btn-sm btn-toggle-suspend" onclick="toggleUserStatus(this)">Suspend</button></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Rafiq Ahmed</strong></td>
-                        <td>rafiq.ahmed@careconnect.local</td>
-                        <td>Volunteer Helper</td>
-                        <td>Dhanmondi, Dhaka</td>
-                        <td><span class="badge badge-success badge-user-status">Active</span></td>
-                        <td><button type="button" class="btn btn-danger btn-sm btn-toggle-suspend" onclick="toggleUserStatus(this)">Suspend</button></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Dr. Farhana Ahmed</strong></td>
-                        <td>dr.farhana@careconnect.local</td>
-                        <td>Doctor</td>
-                        <td>Dhanmondi, Dhaka</td>
-                        <td><span class="badge badge-success badge-user-status">Active</span></td>
-                        <td><button type="button" class="btn btn-danger btn-sm btn-toggle-suspend" onclick="toggleUserStatus(this)">Suspend</button></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Tariq Rahman</strong></td>
-                        <td>tariq.rahman@careconnect.local</td>
-                        <td>Family Guardian</td>
-                        <td>Gulshan, Dhaka</td>
-                        <td><span class="badge badge-success badge-user-status">Active</span></td>
-                        <td><button type="button" class="btn btn-danger btn-sm btn-toggle-suspend" onclick="toggleUserStatus(this)">Suspend</button></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Green Kitchen Catering</strong></td>
-                        <td>vendor.greenkitchen@careconnect.local</td>
-                        <td>Food Provider</td>
-                        <td>Dhanmondi, Dhaka</td>
-                        <td><span class="badge badge-success badge-user-status">Active</span></td>
-                        <td><button type="button" class="btn btn-danger btn-sm btn-toggle-suspend" onclick="toggleUserStatus(this)">Suspend</button></td>
-                    </tr>
-                </tbody>
+                <tbody id="user-list"></tbody>
             </table>
         </div>
 
@@ -97,24 +57,7 @@
                         <th>Action</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>#CMP-102</strong></td>
-                        <td>Mrs. Rokeya Begum</td>
-                        <td>Meal Delivery Delay</td>
-                        <td>Dinner package arrived 40 minutes past scheduled delivery window without prior notification.</td>
-                        <td><span class="badge badge-pending badge-complaint-status">Pending Review</span></td>
-                        <td><button type="button" class="btn btn-primary btn-sm btn-resolve-complaint" onclick="resolveComplaint(this)">Mark Resolved</button></td>
-                    </tr>
-                    <tr>
-                        <td><strong>#CMP-099</strong></td>
-                        <td>Abdul Rahman</td>
-                        <td>App Navigation Feedback</td>
-                        <td>Requested larger font buttons for high-contrast viewing on emergency SOS screen.</td>
-                        <td><span class="badge badge-success badge-complaint-status">Resolved</span></td>
-                        <td><button type="button" class="btn btn-outline btn-sm" disabled>Resolved ✓</button></td>
-                    </tr>
-                </tbody>
+                <tbody id="complaint-list"></tbody>
             </table>
         </div>
     </div>

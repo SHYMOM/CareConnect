@@ -30,23 +30,23 @@
         <!-- Shared Patient Health Summary Card -->
         <div class="card">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-                <h2>Shared Health Profile: <b>Abdul Rahman (ID: CS-8842)</b></h2>
+                <h2>Shared Health Profile: <b id="record-patient-name">Patient</b></h2>
                 <span class="badge badge-success">Patient Consent Active</span>
             </div>
-            <p><strong>Age:</strong> 72 Years | <strong>Blood Group:</strong> O+ | <strong>Linked Guardian:</strong> Tariq Rahman (01899887766)</p>
+            <p id="patient-meta">Loading patient summary...</p>
             
             <div class="row" style="margin-top: 15px;">
                 <div class="col notice-box" style="margin-bottom: 0;">
                     <h3>Chronic Conditions</h3>
-                    <p>● Type 2 Diabetes Mellitus (Diagnosed 2018)<br>● Essential Hypertension (Diagnosed 2015)<br>● Mild Osteoarthritis (Right Knee)</p>
+                    <p id="chronic-conditions">-</p>
                 </div>
                 <div class="col notice-box" style="margin-bottom: 0;">
                     <h3>Known Drug Allergies</h3>
-                    <p>● Penicillin / Amoxicillin (Causes skin rash)<br>● Sulfa Antibiotics</p>
+                    <p id="allergies">-</p>
                 </div>
                 <div class="col notice-box" style="margin-bottom: 0;">
                     <h3>Recent Vitals Baseline</h3>
-                    <p>● Blood Pressure: 135/85 mmHg<br>● Fasting Blood Glucose: 6.8 mmol/L<br>● Heart Rate: 74 bpm</p>
+                    <p id="patient-vitals">-</p>
                 </div>
             </div>
         </div>
@@ -55,6 +55,7 @@
         <div class="card">
             <h2>Record Check-up & Consultation Notes</h2>
             <form id="health-note-form" method="post" onsubmit="return saveHealthNotes()">
+                <input type="hidden" id="note_patient_id" name="note_patient_id" value="1">
                 <div class="row">
                     <div class="col form-group">
                         <label for="note_patient">Patient Name</label>
@@ -93,20 +94,7 @@
                         <th>Consulting Physician</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>25 Oct 2026</td>
-                        <td>BP: 135/85 | Sugar: 7.1</td>
-                        <td>Patient reports mild dizziness after morning walk. Metformin dose maintained. Advised low sodium intake.</td>
-                        <td>Dr. Farhana Ahmed</td>
-                    </tr>
-                    <tr>
-                        <td>10 Sep 2026</td>
-                        <td>BP: 140/90 | Sugar: 6.9</td>
-                        <td>Routine quarterly checkup. Advised light 20-minute daily indoor walking. Knee joint mobility acceptable.</td>
-                        <td>Dr. Farhana Ahmed</td>
-                    </tr>
-                </tbody>
+                <tbody id="health-note-list"></tbody>
             </table>
         </div>
     </div>

@@ -25,13 +25,14 @@
     <div class="container">
         <!-- Welcome Card -->
         <div class="card">
-            <h1>Welcome, <b>Abdul Rahman</b></h1>
-            <p class="text-muted">Role: Care Seeker (Senior Citizen) | Location: <b>Dhanmondi, Dhaka</b> | ID: <b>CS-8842</b></p>
+            <h1>Welcome, <b id="dashboard-user-name">Abdul Rahman</b></h1>
+            <p class="text-muted">Role: Care Seeker | Location: <b id="dashboard-user-address">Dhanmondi, Dhaka</b> | ID: <b id="dashboard-user-id">CS-1001</b></p>
+            <p class="text-muted">Linked Guardian: <b id="dashboard-guardian">Not linked yet</b></p>
         </div>
 
         <!-- Emergency Assistance Alert Box -->
         <div id="sos-alert-box" class="alert alert-danger hidden">
-            <strong>🚨 EMERGENCY ALERT ACTIVE!</strong> Broadcast signal sent to family guardian (Tariq Rahman: 01899887766) and 4 nearby verified volunteers. Stay calm, help is on the way.
+            <strong>🚨 EMERGENCY ALERT ACTIVE!</strong> Broadcast signal sent to <b id="sos-guardian-name">your family guardian</b> and nearby verified volunteers. Stay calm, help is on the way.
         </div>
 
         <!-- Emergency Assistance Box -->
@@ -44,7 +45,7 @@
         <!-- Quick Stats -->
         <div class="row">
             <div class="col card text-center">
-                <h2><b>2</b></h2>
+                <h2><b id="stat-active-requests">0</b></h2>
                 <p class="text-muted">Active Help Requests</p>
             </div>
             <div class="col card text-center">
@@ -52,7 +53,7 @@
                 <p class="text-muted">Medications Remaining Today</p>
             </div>
             <div class="col card text-center">
-                <h2><b>Tomorrow</b></h2>
+                <h2><b id="stat-next-appointment">None</b></h2>
                 <p class="text-muted">Next Doctor Appointment (10:00 AM)</p>
             </div>
         </div>
@@ -71,32 +72,7 @@
                         <th>Status</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>#REQ-101</td>
-                        <td>Medicine Pickup</td>
-                        <td>Pick up blood pressure prescription from Dhanmondi Pharmacy</td>
-                        <td>Rafiq Ahmed</td>
-                        <td>Today, 10:30 AM</td>
-                        <td><span class="badge badge-info">In Progress</span></td>
-                    </tr>
-                    <tr>
-                        <td>#REQ-098</td>
-                        <td>Grocery Assistance</td>
-                        <td>Buy fresh fruits, soft bread, and low-fat milk</td>
-                        <td>Sadia Rahman</td>
-                        <td>Yesterday, 4:00 PM</td>
-                        <td><span class="badge badge-success">Completed</span></td>
-                    </tr>
-                    <tr>
-                        <td>#REQ-094</td>
-                        <td>Companionship</td>
-                        <td>Afternoon reading and garden walking assistance</td>
-                        <td>Tanvir Hasan</td>
-                        <td>28 Oct 2026</td>
-                        <td><span class="badge badge-success">Completed</span></td>
-                    </tr>
-                </tbody>
+                <tbody id="recent-request-list"></tbody>
             </table>
         </div>
     </div>

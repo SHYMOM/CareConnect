@@ -8,7 +8,6 @@
 </head>
 <body>
 
-    <!-- Header -->
     <header class="navbar">
         <a href="../index.html" class="logo">CareConnect</a>
         <ul class="nav-links">
@@ -21,6 +20,9 @@
     <div class="container-sm">
         <div class="card">
             <h2 class="text-center">Create an Account</h2>
+            <p class="text-center text-muted">Your CareConnect ID will be created automatically after registration.</p>
+
+            <div id="form-message" class="alert hidden"></div>
 
             <form id="register-form" onsubmit="return validateRegister()" method="post">
                 <div class="form-group">
@@ -40,14 +42,153 @@
 
                 <div class="form-group">
                     <label for="role">Register As</label>
-                    <select id="role" name="role" required>
+                    <select id="role" name="role" onchange="toggleRoleFields()" required>
                         <option value="">-- Select Role --</option>
                         <option value="care-seeker">Care Seeker (Elderly / Differently-Abled)</option>
                         <option value="volunteer">Volunteer Helper</option>
                         <option value="doctor">Doctor</option>
                         <option value="guardian">Family Guardian</option>
                         <option value="provider">Food Provider</option>
+                        <option value="admin">Administrator</option>
                     </select>
+                </div>
+
+                <div id="role-fields-care-seeker" class="role-fields hidden" data-role="care-seeker">
+                    <div class="form-group">
+                        <label for="date_of_birth">Date of Birth</label>
+                        <input type="date" id="date_of_birth" name="date_of_birth" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender" data-required="true">
+                            <option value="">-- Select Gender --</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="blood_group">Blood Group</label>
+                        <select id="blood_group" name="blood_group" data-required="true">
+                            <option value="">-- Select Blood Group --</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guardian_public_id">Guardian ID</label>
+                        <input type="text" id="guardian_public_id" name="guardian_public_id" placeholder="e.g. GD-4001">
+                        <small class="text-muted">Ask your guardian to register first. You can leave this blank and link later.</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="relationship">Relationship with Guardian</label>
+                        <input type="text" id="relationship" name="relationship" placeholder="e.g. Son, Daughter, Nephew">
+                    </div>
+                    <div class="form-group">
+                        <label for="emergency_contact_name">Emergency Contact Name</label>
+                        <input type="text" id="emergency_contact_name" name="emergency_contact_name" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="emergency_contact_phone">Emergency Contact Phone</label>
+                        <input type="text" id="emergency_contact_phone" name="emergency_contact_phone" placeholder="01XXXXXXXXX" data-required="true">
+                    </div>
+                </div>
+
+                <div id="role-fields-volunteer" class="role-fields hidden" data-role="volunteer">
+                    <div class="form-group">
+                        <label for="nid_number">National ID (NID) Number</label>
+                        <input type="text" id="nid_number" name="nid_number" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="skills">Skills</label>
+                        <input type="text" id="skills" name="skills" placeholder="e.g. Grocery shopping, medicine pickup" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="availability_hours">Availability</label>
+                        <input type="text" id="availability_hours" name="availability_hours" placeholder="e.g. Weekends, evenings" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="service_area">Service Area</label>
+                        <input type="text" id="service_area" name="service_area" placeholder="e.g. Dhanmondi, Dhaka" data-required="true">
+                    </div>
+                </div>
+
+                <div id="role-fields-doctor" class="role-fields hidden" data-role="doctor">
+                    <div class="form-group">
+                        <label for="specialization">Specialization</label>
+                        <input type="text" id="specialization" name="specialization" placeholder="e.g. General Medicine & Geriatrics" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="bmdc_registration">BMDC Registration Number</label>
+                        <input type="text" id="bmdc_registration" name="bmdc_registration" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="degree">Degree</label>
+                        <input type="text" id="degree" name="degree" placeholder="e.g. MBBS, FCPS" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="years_experience">Years of Experience</label>
+                        <input type="number" id="years_experience" name="years_experience" min="0" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="availability_days">Availability Days</label>
+                        <input type="text" id="availability_days" name="availability_days" placeholder="e.g. Sun, Tue, Thu (10 AM - 1 PM)" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="consultation_modes">Consultation Modes</label>
+                        <input type="text" id="consultation_modes" name="consultation_modes" placeholder="e.g. Home Visit, Clinic, Teleconsultation" data-required="true">
+                    </div>
+                </div>
+
+                <div id="role-fields-guardian" class="role-fields hidden" data-role="guardian">
+                    <div class="form-group">
+                        <label for="guardian_relationship">Relationship</label>
+                        <input type="text" id="guardian_relationship" name="guardian_relationship" placeholder="e.g. Son, Daughter, Brother" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="guardian_availability">Availability</label>
+                        <input type="text" id="guardian_availability" name="availability" placeholder="e.g. Evenings and weekends" data-required="true">
+                    </div>
+                </div>
+
+                <div id="role-fields-provider" class="role-fields hidden" data-role="provider">
+                    <div class="form-group">
+                        <label for="business_name">Business Name</label>
+                        <input type="text" id="business_name" name="business_name" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="trade_license">Trade License Number</label>
+                        <input type="text" id="trade_license" name="trade_license" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="food_safety_certificate">Food Safety Certificate Number</label>
+                        <input type="text" id="food_safety_certificate" name="food_safety_certificate">
+                    </div>
+                    <div class="form-group">
+                        <label for="service_categories">Service Categories</label>
+                        <input type="text" id="service_categories" name="service_categories" placeholder="e.g. Meal Package, Daily Supplies" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="delivery_zones">Delivery Zones</label>
+                        <input type="text" id="delivery_zones" name="delivery_zones" placeholder="e.g. Dhanmondi, Gulshan" data-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="operating_hours">Operating Hours</label>
+                        <input type="text" id="operating_hours" name="operating_hours" placeholder="e.g. 10 AM - 8 PM" data-required="true">
+                    </div>
+                </div>
+
+                <div id="role-fields-admin" class="role-fields hidden" data-role="admin">
+                    <div class="form-group">
+                        <label for="department">Department</label>
+                        <input type="text" id="department" name="department" placeholder="e.g. Platform Operations" data-required="true">
+                    </div>
                 </div>
 
                 <div class="form-group">
@@ -74,12 +215,10 @@
         </div>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
         <p>&copy; 2026 CareConnect - AIUB Web Technologies Group 5</p>
     </footer>
 
-    <!-- JavaScript Files -->
     <script src="../controllers/authController.js"></script>
     <script src="../controllers/mainController.js"></script>
 </body>

@@ -8,7 +8,6 @@
 </head>
 <body>
 
-    <!-- Header -->
     <header class="navbar">
         <a href="../index.html" class="logo">CareConnect</a>
         <ul class="nav-links">
@@ -22,10 +21,12 @@
         <div class="card">
             <h2 class="text-center">Login to Your Account</h2>
 
+            <div id="form-message" class="alert hidden"></div>
+
             <form id="login-form" onsubmit="return validateLogin()" method="post">
                 <div class="form-group">
                     <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" value="demo@careconnect.local" placeholder="name@example.com" required>
+                    <input type="email" id="email" name="email" value="abdul.rahman@careconnect.local" placeholder="name@example.com" required>
                 </div>
 
                 <div class="form-group">
@@ -37,7 +38,7 @@
                     <label for="role">User Role</label>
                     <select id="role" name="role" required>
                         <option value="">-- Select Role --</option>
-                        <option value="care-seeker" selected >Care Seeker (Elderly / Differently-Abled)</option>
+                        <option value="care-seeker" selected>Care Seeker (Elderly / Differently-Abled)</option>
                         <option value="volunteer">Volunteer Helper</option>
                         <option value="doctor">Doctor</option>
                         <option value="guardian">Family Guardian</option>
@@ -63,12 +64,10 @@
         </div>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
         <p>&copy; 2026 CareConnect - AIUB Web Technologies Group 5</p>
     </footer>
 
-    <!-- JavaScript Files -->
     <script src="../controllers/authController.js"></script>
     <script src="../controllers/mainController.js"></script>
 </body>

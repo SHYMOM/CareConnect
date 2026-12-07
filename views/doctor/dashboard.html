@@ -31,26 +31,26 @@
         <!-- Quick Stats -->
         <div class="row">
             <div class="col card text-center">
-                <h2><b>2</b></h2>
+                <h2><b id="doctor-pending">0</b></h2>
                 <p class="text-muted">Pending Consultation Requests</p>
             </div>
             <div class="col card text-center">
-                <h2><b>3</b></h2>
+                <h2><b id="doctor-scheduled">0</b></h2>
                 <p class="text-muted">Appointments Scheduled Today</p>
             </div>
             <div class="col card text-center">
-                <h2><b>24</b></h2>
+                <h2><b id="doctor-prescriptions">0</b></h2>
                 <p class="text-muted">Active Digital Prescriptions</p>
             </div>
             <div class="col card text-center">
-                <h2><b>18</b></h2>
+                <h2><b id="doctor-patients">0</b></h2>
                 <p class="text-muted">Linked Elderly Patients</p>
             </div>
         </div>
 
         <!-- Today's Consultation Schedule -->
         <div class="card">
-            <h2>Today's Consultation Schedule</h2>
+            <h2>Upcoming Consultation Schedule</h2>
             <table class="table">
                 <thead>
                     <tr>
@@ -62,32 +62,7 @@
                         <th>Status</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>10:00 AM</td>
-                        <td>Abdul Rahman</td>
-                        <td>72</td>
-                        <td>Hypertension & Blood Sugar Checkup</td>
-                        <td><span class="badge badge-success">Health History Shared</span></td>
-                        <td><span class="badge badge-info">Confirmed</span></td>
-                    </tr>
-                    <tr>
-                        <td>11:30 AM</td>
-                        <td>Sultana Razia</td>
-                        <td>68</td>
-                        <td>Joint Pain & Mobility Advice</td>
-                        <td><span class="badge badge-success">Health History Shared</span></td>
-                        <td><span class="badge badge-info">Confirmed</span></td>
-                    </tr>
-                    <tr>
-                        <td>12:15 PM</td>
-                        <td>Mahbubul Alam</td>
-                        <td>75</td>
-                        <td>Routine Heart Medication Follow-up</td>
-                        <td><span class="badge badge-info">Basic Summary</span></td>
-                        <td><span class="badge badge-pending">Pending Check-in</span></td>
-                    </tr>
-                </tbody>
+                <tbody id="today-schedule"></tbody>
             </table>
         </div>
 

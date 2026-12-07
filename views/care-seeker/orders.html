@@ -40,7 +40,7 @@
                 <p class="text-muted">Provider: Green Kitchen Catering</p>
                 <div class="product-price">৳ 220</div>
                 <p><span class="badge badge-success">Diabetic-Friendly</span> <span class="badge badge-info">Low-Salt</span></p>
-                <button type="button" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+                <button type="button" onclick="addToCart(1, 'Steamed Fish & Soft Rice', 220, 8)" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
             </div>
 
             <div class="col product-box">
@@ -48,15 +48,15 @@
                 <p class="text-muted">Provider: Green Kitchen Catering</p>
                 <div class="product-price">৳ 160</div>
                 <p><span class="badge badge-pending">Soft Food</span> <span class="badge badge-success">Diabetic</span></p>
-                <button type="button" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+                <button type="button" onclick="addToCart(2, 'Vegetable Oats Khichuri', 160, 8)" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
             </div>
 
             <div class="col product-box">
                 <h3>Hygiene Essentials Pack</h3>
-                <p class="text-muted">Provider: CarePlus Medical Supplies</p>
+                <p class="text-muted">Provider: Green Kitchen Catering</p>
                 <div class="product-price">৳ 350</div>
                 <p><span class="badge badge-info">Basic Essentials</span></p>
-                <button type="button" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+                <button type="button" onclick="addToCart(3, 'Hygiene Essentials Pack', 350, 8)" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
             </div>
         </div>
 
@@ -94,6 +94,23 @@
 
                 <button type="submit" class="btn btn-primary">Place Delivery Order</button>
             </form>
+        </div>
+
+        <div class="card">
+            <h2>Recent Meal Orders</h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Items</th>
+                        <th>Order Type</th>
+                        <th>Delivery Slot</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="order-list"></tbody>
+            </table>
         </div>
     </div>
 

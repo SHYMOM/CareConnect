@@ -49,20 +49,20 @@
         <!-- Overall KPI Cards -->
         <div class="row">
             <div class="col card text-center">
-                <h2><b>310</b></h2>
-                <p class="text-muted">Total Completed Tasks</p>
+                <h2><b id="report-help">0</b></h2>
+                <p class="text-muted">Completed Help Requests</p>
             </div>
             <div class="col card text-center">
-                <h2><b>486 hrs</b></h2>
-                <p class="text-muted">Total Volunteer Service Hours</p>
+                <h2><b id="report-appointments">0</b></h2>
+                <p class="text-muted">Confirmed Appointments</p>
             </div>
             <div class="col card text-center">
-                <h2><b>182</b></h2>
-                <p class="text-muted">Dietary Meals Delivered</p>
+                <h2><b id="report-prescriptions">0</b></h2>
+                <p class="text-muted">Prescriptions Issued</p>
             </div>
             <div class="col card text-center">
-                <h2><b>4.8 ⭐</b></h2>
-                <p class="text-muted">Average Community Satisfaction</p>
+                <h2><b id="report-complaints">0</b></h2>
+                <p class="text-muted">Resolved Complaints</p>
             </div>
         </div>
 
@@ -73,77 +73,17 @@
                 <thead>
                     <tr>
                         <th>Assistance Category</th>
-                        <th>Total Tasks Completed</th>
+                        <th>Completed Requests</th>
                         <th>Average Fulfillment Time</th>
-                        <th>Community Rating</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>Grocery Shopping & Essentials</td>
-                        <td>124 Tasks</td>
-                        <td>1.2 Hours</td>
-                        <td>4.9 ⭐</td>
-                    </tr>
-                    <tr>
-                        <td>Prescription Medicine Pickup</td>
-                        <td>98 Tasks</td>
-                        <td>45 Minutes</td>
-                        <td>4.9 ⭐</td>
-                    </tr>
-                    <tr>
-                        <td>Minor Home Maintenance & Repairs</td>
-                        <td>46 Tasks</td>
-                        <td>2.4 Hours</td>
-                        <td>4.7 ⭐</td>
-                    </tr>
-                    <tr>
-                        <td>Companionship & Conversation Visits</td>
-                        <td>42 Tasks</td>
-                        <td>1.8 Hours</td>
-                        <td>5.0 ⭐</td>
-                    </tr>
-                </tbody>
+                <tbody id="report-category-list"></tbody>
             </table>
         </div>
 
-        <!-- Top Volunteer Contributors -->
         <div class="card">
-            <h2>Top Volunteer Contributors (Dhanmondi Zone)</h2>
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th>Volunteer Name</th>
-                        <th>Completed Errands</th>
-                        <th>Logged Hours</th>
-                        <th>Trust Badge</th>
-                        <th>Rating</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Rafiq Ahmed</strong></td>
-                        <td>14 Errands</td>
-                        <td>28 Hours</td>
-                        <td><span class="badge badge-success">Community Hero ⭐</span></td>
-                        <td>4.9 / 5.0</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Sadia Rahman</strong></td>
-                        <td>12 Errands</td>
-                        <td>22 Hours</td>
-                        <td><span class="badge badge-success">Active Helper</span></td>
-                        <td>4.8 / 5.0</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Tanvir Hasan</strong></td>
-                        <td>9 Errands</td>
-                        <td>18 Hours</td>
-                        <td><span class="badge badge-info">Fast Responder</span></td>
-                        <td>4.9 / 5.0</td>
-                    </tr>
-                </tbody>
-            </table>
+            <h2>Report Period</h2>
+            <p class="text-muted">Figures are generated from care connection, appointment, prescription, and complaint records inside the selected date range.</p>
         </div>
     </div>
 

@@ -40,44 +40,7 @@
                         <th>Actions</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>Tomorrow (10:00 AM)</td>
-                        <td><strong>Abdul Rahman</strong></td>
-                        <td>Age: 72 | 01711223344</td>
-                        <td>Blood pressure fluctuation and headache since yesterday morning.</td>
-                        <td><span class="badge badge-success">Health History Granted</span></td>
-                        <td><span class="badge badge-pending badge-status">Pending Review</span></td>
-                        <td>
-                            <button type="button" class="btn btn-primary btn-sm btn-doctor-accept" onclick="acceptDoctorAppointment(this)">Accept</button>
-                            <button type="button" class="btn btn-outline btn-sm btn-doctor-decline" onclick="declineDoctorAppointment(this)" style="color: #666; border-color: #ccc; margin-left: 5px;">Decline</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>05 Nov 2026 (3:00 PM)</td>
-                        <td><strong>Farida Yasmin</strong></td>
-                        <td>Age: 65 | 01912345678</td>
-                        <td>Knee joint inflammation, requesting pain management consultation.</td>
-                        <td><span class="badge badge-success">Health History Granted</span></td>
-                        <td><span class="badge badge-pending badge-status">Pending Review</span></td>
-                        <td>
-                            <button type="button" class="btn btn-primary btn-sm btn-doctor-accept" onclick="acceptDoctorAppointment(this)">Accept</button>
-                            <button type="button" class="btn btn-outline btn-sm btn-doctor-decline" onclick="declineDoctorAppointment(this)" style="color: #666; border-color: #ccc; margin-left: 5px;">Decline</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>08 Nov 2026 (11:00 AM)</td>
-                        <td><strong>Shamsur Rahman</strong></td>
-                        <td>Age: 79 | 01811224455</td>
-                        <td>Routine diabetes follow-up and prescription refill guidance.</td>
-                        <td><span class="badge badge-info">Basic Info Only</span></td>
-                        <td><span class="badge badge-pending badge-status">Pending Review</span></td>
-                        <td>
-                            <button type="button" class="btn btn-primary btn-sm btn-doctor-accept" onclick="acceptDoctorAppointment(this)">Accept</button>
-                            <button type="button" class="btn btn-outline btn-sm btn-doctor-decline" onclick="declineDoctorAppointment(this)" style="color: #666; border-color: #ccc; margin-left: 5px;">Decline</button>
-                        </td>
-                    </tr>
-                </tbody>
+                <tbody id="appointment-request-list"></tbody>
             </table>
         </div>
 
@@ -94,22 +57,7 @@
                         <th>Prescription</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>Today, 10:00 AM</td>
-                        <td>Abdul Rahman</td>
-                        <td>In-Person Home Visit Assisted by Volunteer</td>
-                        <td><span class="badge badge-success">Confirmed</span></td>
-                        <td><a href="prescriptions.html" class="btn btn-secondary btn-sm">Issue Rx</a></td>
-                    </tr>
-                    <tr>
-                        <td>Yesterday, 4:00 PM</td>
-                        <td>Sultana Razia</td>
-                        <td>Clinic Follow-up</td>
-                        <td><span class="badge badge-success">Completed</span></td>
-                        <td><span class="badge badge-info">Rx Issued</span></td>
-                    </tr>
-                </tbody>
+                <tbody id="confirmed-appointment-list"></tbody>
             </table>
         </div>
     </div>

@@ -37,6 +37,7 @@
                 <thead>
                     <tr>
                         <th>Applicant Name</th>
+                        <th>Applicant ID</th>
                         <th>Applied Role</th>
                         <th>Document Type Submitted</th>
                         <th>Document Number / Link</th>
@@ -45,44 +46,7 @@
                         <th>Verification Actions</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Tanvir Hasan</strong></td>
-                        <td>Volunteer Helper</td>
-                        <td>Bangladesh National ID (NID)</td>
-                        <td>NID-1995267182910</td>
-                        <td>Today, 08:30 AM</td>
-                        <td><span class="badge badge-pending badge-status">Pending Review</span></td>
-                        <td>
-                            <button type="button" class="btn btn-primary btn-sm btn-admin-approve" onclick="approveVerification(this)">Approve</button>
-                            <button type="button" class="btn btn-danger btn-sm btn-admin-reject" onclick="rejectVerification(this)" style="margin-left: 5px;">Reject</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td><strong>Dr. Mahmudur Rahman</strong></td>
-                        <td>Doctor / Medical Team</td>
-                        <td>BMDC Medical License & Degree</td>
-                        <td>BMDC-Reg-89102-A</td>
-                        <td>Yesterday, 04:15 PM</td>
-                        <td><span class="badge badge-pending badge-status">Pending Review</span></td>
-                        <td>
-                            <button type="button" class="btn btn-primary btn-sm btn-admin-approve" onclick="approveVerification(this)">Approve</button>
-                            <button type="button" class="btn btn-danger btn-sm btn-admin-reject" onclick="rejectVerification(this)" style="margin-left: 5px;">Reject</button>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td><strong>Healthy Bites Catering</strong></td>
-                        <td>Food & Supply Provider</td>
-                        <td>Trade License & Health Inspection</td>
-                        <td>TL-DHAKA-NORTH-5521</td>
-                        <td>29 Oct 2026</td>
-                        <td><span class="badge badge-pending badge-status">Pending Review</span></td>
-                        <td>
-                            <button type="button" class="btn btn-primary btn-sm btn-admin-approve" onclick="approveVerification(this)">Approve</button>
-                            <button type="button" class="btn btn-danger btn-sm btn-admin-reject" onclick="rejectVerification(this)" style="margin-left: 5px;">Reject</button>
-                        </td>
-                    </tr>
-                </tbody>
+                <tbody id="pending-verifications"></tbody>
             </table>
         </div>
 
@@ -93,35 +57,14 @@
                 <thead>
                     <tr>
                         <th>Name</th>
+                        <th>User ID</th>
                         <th>Role</th>
                         <th>Document Verified</th>
                         <th>Verified Date</th>
                         <th>Approval Status</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Rafiq Ahmed</strong></td>
-                        <td>Volunteer Helper</td>
-                        <td>National ID (NID-199826926XXXX)</td>
-                        <td>25 Oct 2026</td>
-                        <td><span class="badge badge-success">Approved ✓</span></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Dr. Farhana Ahmed</strong></td>
-                        <td>Doctor</td>
-                        <td>BMDC Registration (A-54912)</td>
-                        <td>20 Oct 2026</td>
-                        <td><span class="badge badge-success">Approved ✓</span></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Green Kitchen Catering</strong></td>
-                        <td>Food Provider</td>
-                        <td>Trade License (TL-DH-2024-8819)</td>
-                        <td>18 Oct 2026</td>
-                        <td><span class="badge badge-success">Approved ✓</span></td>
-                    </tr>
-                </tbody>
+                <tbody id="verified-list"></tbody>
             </table>
         </div>
     </div>

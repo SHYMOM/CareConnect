@@ -30,7 +30,7 @@
 
         <!-- Doctors Selection Cards -->
         <h2>Available Verified Doctors</h2>
-        <div class="row">
+        <div class="row" id="doctor-cards">
             <div class="col card text-center">
                 <h3>Dr. Farhana Ahmed</h3>
                 <p class="text-muted">General Medicine & Geriatrics</p>
@@ -114,20 +114,7 @@
                         <th>Prescribed Medicines / Status</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>25 Oct 2026</td>
-                        <td>Dr. Farhana Ahmed</td>
-                        <td>Type 2 Diabetes & Hypertension</td>
-                        <td>Tab. Metformin 500mg (1-0-1), Tab. Losartan 50mg (0-1-0)</td>
-                    </tr>
-                    <tr>
-                        <td>12 Oct 2026</td>
-                        <td>Dr. Rafiqul Islam</td>
-                        <td>Lipid Profile Follow-up</td>
-                        <td>Tab. Atorvastatin 10mg (0-0-1 at night)</td>
-                    </tr>
-                </tbody>
+                <tbody id="prescription-list"></tbody>
             </table>
         </div>
     </div>
@@ -138,8 +125,6 @@
     </footer>
 
     <!-- JavaScript Files -->
-    <script src="../../models/store.js"></script>
-    <script src="../../models/appointmentModel.js"></script>
     <script src="../../controllers/careSeekerController.js"></script>
     <script src="../../controllers/mainController.js"></script>
 </body>

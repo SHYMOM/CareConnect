@@ -34,23 +34,23 @@
         <!-- Stats -->
         <div class="row">
             <div class="col card text-center">
-                <h2><b>148</b></h2>
+                <h2><b id="stat-users">0</b></h2>
                 <p class="text-muted">Registered Users</p>
             </div>
             <div class="col card text-center">
-                <h2><b>42</b></h2>
+                <h2><b id="stat-volunteers">0</b></h2>
                 <p class="text-muted">Verified Volunteers</p>
             </div>
             <div class="col card text-center">
-                <h2><b>16</b></h2>
+                <h2><b id="stat-doctors">0</b></h2>
                 <p class="text-muted">Registered Doctors</p>
             </div>
             <div class="col card text-center">
-                <h2><b>310</b></h2>
+                <h2><b id="stat-completed">0</b></h2>
                 <p class="text-muted">Tasks Completed</p>
             </div>
             <div class="col card text-center">
-                <h2><b style="color: #cc6600;">3</b></h2>
+                <h2><b id="stat-pending" style="color: #cc6600;">0</b></h2>
                 <p class="text-muted">Pending Verifications</p>
             </div>
         </div>
@@ -68,11 +68,11 @@
                         <th>Response Status</th>
                     </tr>
                 </thead>
-                <tbody>
+                <tbody id="log-list">
                     <tr>
                         <td>Today, 09:12 AM</td>
                         <td>SOS Button Press</td>
-                        <td>Abdul Rahman (CS-8842)</td>
+                        <td>Abdul Rahman (CS-1001)</td>
                         <td>Dhanmondi, Dhaka</td>
                         <td><span class="badge badge-success">Guardian & Volunteer Acknowledged</span></td>
                     </tr>
@@ -99,7 +99,7 @@
             <div class="col card text-center">
                 <h3>Document Verifications</h3>
                 <p>Verify National IDs, medical licenses, and business permits.</p>
-                <a href="verifications.html" class="btn btn-primary btn-sm">Review Pending (3)</a>
+                <a href="verifications.html" id="pending-verification-count" class="btn btn-primary btn-sm">Review Pending</a>
             </div>
             <div class="col card text-center">
                 <h3>Account Management</h3>

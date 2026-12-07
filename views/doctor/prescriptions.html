@@ -31,6 +31,7 @@
         <div class="card">
             <h2>Create New Digital Prescription</h2>
             <form id="prescription-form" method="post" onsubmit="return issuePrescription()">
+                <input type="hidden" id="prescription_patient_id" name="prescription_patient_id" value="1">
                 <div class="row">
                     <div class="col form-group">
                         <label for="patient_name">Patient Name</label>
@@ -82,22 +83,7 @@
                         <th>Sync Status</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>25 Oct 2026</td>
-                        <td><strong>Abdul Rahman</strong></td>
-                        <td>Type 2 Diabetes & Hypertension</td>
-                        <td>Tab. Metformin (500mg, 1-0-1), Tab. Losartan (50mg, 0-1-0) - 30 Days</td>
-                        <td><span class="badge badge-success">Active & Synced</span></td>
-                    </tr>
-                    <tr>
-                        <td>12 Oct 2026</td>
-                        <td><strong>Fatima Begum</strong></td>
-                        <td>Hyperlipidemia</td>
-                        <td>Tab. Atorvastatin (10mg, 0-0-1 at night) - 60 Days</td>
-                        <td><span class="badge badge-success">Active & Synced</span></td>
-                    </tr>
-                </tbody>
+                <tbody id="prescriptions-table-body"></tbody>
             </table>
         </div>
     </div>
