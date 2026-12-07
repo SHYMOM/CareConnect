@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareConnect - Medicine Schedule</title>
-    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
 
@@ -17,8 +17,8 @@
             <li><a href="medications.html" class="active">Medications</a></li>
             <li><a href="appointments.html">Appointments</a></li>
             <li><a href="orders.html">Meal Orders</a></li>
-            <li><a href="../../profile.html">Profile</a></li>
-            <li><a href="../../login.html" onclick="return confirmLogout()">Logout</a></li>
+            <li><a href="../profile.html">Profile</a></li>
+            <li><a href="../login.html" onclick="return confirmLogout()">Logout</a></li>
         </ul>
     </header>
 
@@ -36,40 +36,7 @@
             <!-- Medicine Checklist Column -->
             <div class="col card">
                 <h2>Today's Medication Checklist</h2>
-                <div id="med-list">
-                    <div class="med-item">
-                        <div>
-                            <h3>Tab. Metformin 500mg</h3>
-                            <p class="text-muted">Morning (8:00 AM) - After breakfast</p>
-                        </div>
-                        <div>
-                            <span class="badge badge-pending">Pending</span>
-                            <button type="button" onclick="toggleMedication(this)" class="btn btn-secondary btn-sm" style="margin-left: 8px;">Mark Taken</button>
-                        </div>
-                    </div>
-
-                    <div class="med-item">
-                        <div>
-                            <h3>Tab. Losartan 50mg</h3>
-                            <p class="text-muted">Afternoon (1:30 PM) - Blood pressure maintenance</p>
-                        </div>
-                        <div>
-                            <span class="badge badge-pending">Pending</span>
-                            <button type="button" onclick="toggleMedication(this)" class="btn btn-secondary btn-sm" style="margin-left: 8px;">Mark Taken</button>
-                        </div>
-                    </div>
-
-                    <div class="med-item">
-                        <div>
-                            <h3>Tab. Atorvastatin 10mg</h3>
-                            <p class="text-muted">Night (9:00 PM) - After dinner (Cholesterol)</p>
-                        </div>
-                        <div>
-                            <span class="badge badge-success">Taken</span>
-                            <button type="button" onclick="toggleMedication(this)" class="btn btn-outline btn-sm" style="margin-left: 8px; color: #333; border-color: #ccc;">Mark Taken</button>
-                        </div>
-                    </div>
-                </div>
+                <div id="med-list"></div>
             </div>
 
             <!-- Add Medicine Form Column -->
@@ -113,7 +80,9 @@
     </footer>
 
     <!-- JavaScript Files -->
-    <script src="../../js/care-seeker.js"></script>
-    <script src="../../js/main.js"></script>
+    <script src="../../models/store.js"></script>
+    <script src="../../models/medicationModel.js"></script>
+    <script src="../../controllers/careSeekerController.js"></script>
+    <script src="../../controllers/mainController.js"></script>
 </body>
 </html>

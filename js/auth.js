@@ -44,6 +44,9 @@ function validateRegister() {
         return false;
     }
 
+    //Email validation
+    if(email)
+
     if (pass != confirmPass) {
         alert("Passwords do not match!");
         return false;

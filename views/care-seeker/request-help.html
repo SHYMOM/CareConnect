@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareConnect - Request Help</title>
-    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
 
@@ -17,8 +17,8 @@
             <li><a href="medications.html">Medications</a></li>
             <li><a href="appointments.html">Appointments</a></li>
             <li><a href="orders.html">Meal Orders</a></li>
-            <li><a href="../../profile.html">Profile</a></li>
-            <li><a href="../../login.html" onclick="return confirmLogout()">Logout</a></li>
+            <li><a href="../profile.html">Profile</a></li>
+            <li><a href="../login.html" onclick="return confirmLogout()">Logout</a></li>
         </ul>
     </header>
 
@@ -61,7 +61,7 @@
                         </select>
                     </div>
 
-                    <button type="submit" class="btn btn-primary btn-block">Submit Help Request</button>
+                    <button type="submit" id="request-submit" class="btn btn-primary btn-block">Submit Help Request</button>
                 </form>
             </div>
 
@@ -77,6 +77,11 @@
                 </ul>
             </div>
         </div>
+
+        <div class="card">
+            <h2>My Help Requests</h2>
+            <div id="request-list"></div>
+        </div>
     </div>
 
     <!-- Footer -->
@@ -85,7 +90,9 @@
     </footer>
 
     <!-- JavaScript Files -->
-    <script src="../../js/care-seeker.js"></script>
-    <script src="../../js/main.js"></script>
+    <script src="../../models/store.js"></script>
+    <script src="../../models/requestModel.js"></script>
+    <script src="../../controllers/careSeekerController.js"></script>
+    <script src="../../controllers/mainController.js"></script>
 </body>
 </html>
